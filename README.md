@@ -1,16 +1,16 @@
-## Hi there 👋
+# Xin chào, mình là Nguyễn Đức Thiện!
 
-<!--
-**123456789thienqp-crypto/123456789thienqp-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mình là sinh viên năm nhất ngành **Công nghệ thông tin** tại **Trường Đại học Giao thông Vận tải (UTC)**.
 
-Here are some ideas to get you started:
+## Mục tiêu nghề nghiệp
+- Định hướng theo đuổi vị trí **Lập trình viên Web** (Backend / Fullstack).
+- Xây dựng nền tảng vững chắc về lập trình, cơ sở dữ liệu và phát triển ứng dụng web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Kỹ năng đang học
+- Ngôn ngữ lập trình: C
+- Công cụ: Git, GitHub, Dev-C++, VS Code
+- Định hướng tiếp theo: HTML, CSS, JavaScript
+
+## Thông tin liên hệ
+- MSSV: 261231621
+- GitHub: https://github.com/123456789thienqp-crypto
